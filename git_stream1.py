@@ -16,3 +16,4 @@ width=st.slider("select the width",100,500)
 img1=cv2.resize(img,(width,Height))
 
 st.image(img1)
+
